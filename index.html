@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Simulador de orçamento Freelancer</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <script src='script.js'></script>
+</head>
+<body>
+    <header>
+        <h1>Simulador de orçamento</h1>
+        <p>Simulador que oferece serviços de TI</p>
+        <br>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#pedidos">Pedidos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+    <main>
+       <section id="sobre" class="categoria">
+        <h2>Sobre</h2>
+        <p>Simulador de orçamento freelancer criado para facilitar a estimativa de custos de serviços de desenvolvimento web. Ao selecionar os serviços desejados, o sistema calcula automaticamente o valor total do projeto.</p>
+       </section>
+
+       <section id="servicos" class="categoria"> 
+        <h2>Serviços</h2>
+        <div class="produtos">
+            <h3>Formatação</h3>
+            <p> Formatação completa de computadores e notebooks, com limpeza total do sistema para melhorar o desempenho e eliminar erros, lentidão e vírus. Inclui instalação do sistema operacional, drivers atualizados e programas básicos essenciais para uso diário. Indicado para equipamentos lentos, com falhas no sistema ou que necessitam de uma reinstalação completa. </p>
+            <span class="preco">R$ 150.00</span>
+            <button class="adicionar">Adicionar</button>
+        </div>
+        <div class="produtos">
+            <h3>Instalação de programas</h3>
+            <p> Instalação e configuração de programas essenciais para uso em computadores e notebooks, garantindo funcionamento correto e desempenho adequado. Inclui softwares como navegadores, pacote Office, leitores de PDF, antivírus e outros aplicativos conforme a necessidade. </p>
+            <span class="preco">R$ 80.00</span>
+            <button class="adicionar">Adicionar</button>
+        </div>
+        <div class="produtos">
+            <h3>Remoção de vírus</h3>
+            <p> Eliminação de vírus, malwares e programas indesejados que prejudicam o desempenho do computador. O serviço inclui limpeza completa do sistema, correção de falhas causadas por infecções e aplicação de medidas de segurança para evitar novos problemas. </p>
+            <span class="preco">R$ 100.00</span>
+            <button class="adicionar">Adicionar</button>
+        </div>
+        <div class="produtos">
+            <h3>Backup</h3>
+            <p> Realização de cópia e proteção de arquivos importantes, como documentos, fotos, vídeos e outros dados, garantindo segurança contra perdas acidentais, falhas no sistema ou vírus. O serviço inclui organização dos arquivos e transferência para outro dispositivo ou armazenamento seguro. </p>
+            <span class="preco">R$ 180.00</span>
+            <button class="adicionar">Adicionar</button>
+        </div>
+       </section>
+
+       <section id="pedidos" class="categoria">
+        <h2>Pedidos</h2>
+        <ul id="lista-pedidos"></ul>
+        <p id="total">Total: R$ 0,00</p>
+        <button id="finalizar-pedido">Finalizar Pedido</button>
+       </section>
+
+       <section id="contato" class="categoria">
+        <h2>Contato</h2>
+        <p>Para mais informações ou para solicitar um orçamento personalizado, entre em contato:</p>
+        <div class="redes-sociais">
+            <a href="https://wa.me/43998052669" target="_blank">Whatsapp</a>
+            <a href="https://instagram.com/jessica_limonge" target="_blank">Instagram</a>
+        </div>
+       </section>
+    </main>
+    
+    <footer>
+        <p>@ Todos os direitos reservados.</p>
+        <p>
+        <em>Desenvolvido por: </em>
+        <a>Jéssica Limonge</a>
+        </p>
+    </footer>
+</body>
+</html>
